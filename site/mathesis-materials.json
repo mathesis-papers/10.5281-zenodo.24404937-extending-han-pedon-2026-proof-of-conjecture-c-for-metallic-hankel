@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "han-pedon-metallic-hankel-quasipolynomial",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/han-pedon-metallic-hankel-quasipolynomial",
-  "site_url": "https://papers.trureturing.org/han-pedon-metallic-hankel-quasipolynomial/",
   "doi": "10.5281/zenodo.24404938",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/han-pedon-metallic-hankel-quasipolynomial",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/han-pedon-metallic-hankel-quasipolynomial/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "han-pedon-metallic-hankel-quasipolynomial"
 }
